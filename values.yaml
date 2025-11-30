@@ -1,7 +1,6 @@
+# rancher/values.yaml
 hostname: rancher.localhost
 replicas: 1
-
+bootstrapPassword: "admin"
 ingress:
-  enabled: true
-  tls:
-    source: self-signed
+  enabled: false
