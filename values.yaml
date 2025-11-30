@@ -1,0 +1,7 @@
+hostname: rancher.localhost
+replicas: 1
+
+ingress:
+  enabled: true
+  tls:
+    source: self-signed
